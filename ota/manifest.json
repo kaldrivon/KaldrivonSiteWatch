@@ -1,6 +1,6 @@
 {
  "version": "0.7.0-beta.2",
- "url": "https://github.com/kaldrivon/KaldrivonSiteWatch/releases/download/v0.7.0-beta.2/atom-probe-0.7.0-beta.2-ota.bin",
- "sha256": "bcb75a89fdaafb5794376ea87d0cdadb7ab429f00c5a73a1d7733fe357d98dcd",
- "sig": "MEYCIQDbW0tFH7AqUuxAxvrYqEaLSowaEC0Nryos3Q2cRWz3zgIhAO6jAoJfZnYWGhMFLxyQIAFePICXfoOzdAfk5ieKciDN"
+ "url": "https://raw.githubusercontent.com/kaldrivon/KaldrivonSiteWatch/main/ota/atom-probe-0.7.0-beta.2-ota.bin",
+ "sha256": "7f404b5d56bb1b46ab4cb4cd69c07d2bc5feef2e526b2fcba2a1bd07d93b9dfa",
+ "sig": "MEQCIGOPNyD8doyyuXxALSe0RzAmNJqDlg2TGbWNMCiLB6qyAiB2HV5V9G8Np08J1ibJ1UVaGZIunrJO8iGuj0SehsthWA=="
 }

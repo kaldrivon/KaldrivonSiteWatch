@@ -28,7 +28,7 @@ Any other NETCONF client or VES collector can use the same interfaces.
 
 ## Status
 
-Current release: **[0.7.0-beta.1](../../releases/tag/v0.7.0-beta.1)** (pre-release). It is a beta: one NETCONF session is served at a time.
+Current release: **[0.7.0-beta.2](../../releases/tag/v0.7.0-beta.2)** (pre-release). It is a beta: one NETCONF session is served at a time.
 
 ## Flashing a probe
 
